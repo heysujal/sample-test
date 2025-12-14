@@ -1,0 +1,27 @@
+
+> sample-test@1.0.0 test
+> jest
+
+FAIL ./index.test.js
+  ✕ adds 1 + 2 to equal 3 (4 ms)
+
+  ● adds 1 + 2 to equal 3
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 3
+    Received: 1
+
+    [0m [90m 2 |[39m
+     [90m 3 |[39m test([32m'adds 1 + 2 to equal 3'[39m[33m,[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 4 |[39m   expect(sum([35m1[39m[33m,[39m [35m2[39m))[33m.[39mtoBe([35m3[39m)[33m;[39m
+     [90m   |[39m                     [31m[1m^[22m[39m
+     [90m 5 |[39m })[33m;[39m[0m
+
+      at Object.toBe (index.test.js:4:21)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 total
+Snapshots:   0 total
+Time:        0.297 s
+Ran all test suites.
